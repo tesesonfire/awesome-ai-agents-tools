@@ -124,6 +124,7 @@
 为 Agent 提供上下文、工具接入、用量观测与界面增强的配套工具。
 
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers#readme) - 社区维护的 MCP 服务端索引。平台：MCP。价格：开源免费。 `[MCP]` `[Free]` `[Open Source]`
+- [AnyShare](https://anyshare.ai/) - 将任意文件、文件夹或 .zip 转换为可分享页面的托管服务，AI Agent 可通过其远程 MCP 服务、CLI 或 REST API 发布内容。平台：Web、MCP、CLI。价格：提供免费方案；Pro 每月 9 美元。 `Web` `CLI` `MCP` `Free Tier`
 - [ccusage](https://github.com/ccusage/ccusage#readme) - 从本地会话数据统计 Claude Code 等 Agent 的 Token 用量与费用。平台：CLI。价格：开源免费。 `[CLI]` `[Free]` `[Open Source]`
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor#readme) - 实时监控 Claude Code Token 消耗与额度余量的终端面板。平台：CLI。价格：开源免费。 `[CLI]` `[Free]` `[Open Source]`
 - [Context7](https://github.com/upstash/context7#readme) - 为 LLM 与代码编辑器提供最新版本化文档的 MCP 服务。平台：Web、MCP。价格：开源免费，托管服务提供免费额度。 `[MCP]` `[Free Tier]` `[Open Source]`
