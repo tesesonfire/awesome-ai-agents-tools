@@ -123,6 +123,7 @@
 
 为 Agent 提供上下文、工具接入、用量观测与界面增强的配套工具。
 
+- [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp#readme) - 帮助智能体查找大型科技公司旗下应用的替代品，并根据标有日期的来源对比所属公司、价格和许可证。平台：MCP。价格：免费查询，有每日限额。 `[MCP]` `[Free]`
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers#readme) - 社区维护的 MCP 服务端索引。平台：MCP。价格：开源免费。 `[MCP]` `[Free]` `[Open Source]`
 - [ccusage](https://github.com/ccusage/ccusage#readme) - 从本地会话数据统计 Claude Code 等 Agent 的 Token 用量与费用。平台：CLI。价格：开源免费。 `[CLI]` `[Free]` `[Open Source]`
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor#readme) - 实时监控 Claude Code Token 消耗与额度余量的终端面板。平台：CLI。价格：开源免费。 `[CLI]` `[Free]` `[Open Source]`
