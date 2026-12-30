@@ -758,6 +758,20 @@
       "open_source": true
     },
     {
+      "name": "Altworthy MCP",
+      "category": "utilities",
+      "vendor": "Scheduled B.V.",
+      "url": "https://github.com/robertkeus/altworthy-mcp#readme",
+      "latest_release": "https://registry.modelcontextprotocol.io/v0.1/servers/com.altworthy%2Fdirectory/versions/latest",
+      "platforms": [
+        "MCP"
+      ],
+      "pricing": [
+        "Free"
+      ],
+      "open_source": false
+    },
+    {
       "name": "Awesome MCP Servers",
       "category": "utilities",
       "vendor": "Community",

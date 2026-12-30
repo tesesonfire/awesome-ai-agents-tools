@@ -123,6 +123,7 @@ Platforms for coordinating multiple agents, orchestrating workflows, or visually
 
 Supporting tools that supply agents with context, tool access, usage observability, and interface enhancements.
 
+- [Altworthy MCP](https://github.com/robertkeus/altworthy-mcp#readme) - Helps agents find alternatives to Big Tech apps and compare ownership, prices and licenses using dated sources. Platforms: MCP. Pricing: Free lookups with a daily limit. `[MCP]` `[Free]`
 - [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers#readme) - A community-maintained index of MCP servers. Platforms: MCP. Pricing: Free and open source. `[MCP]` `[Free]` `[Open Source]`
 - [ccusage](https://github.com/ccusage/ccusage#readme) - Analyzes token usage and cost for Claude Code and similar agents from local session data. Platforms: CLI. Pricing: Free and open source. `[CLI]` `[Free]` `[Open Source]`
 - [Claude Code Usage Monitor](https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor#readme) - A terminal dashboard that tracks Claude Code token consumption and remaining quota in real time. Platforms: CLI. Pricing: Free and open source. `[CLI]` `[Free]` `[Open Source]`
